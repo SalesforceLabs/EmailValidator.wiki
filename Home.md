@@ -1,1 +1,4 @@
-Welcome to the EmailValidator wiki!
+# Email Validator for Pardot
+
+* Setup Guide
+* User Guide
