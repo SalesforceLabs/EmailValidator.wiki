@@ -53,3 +53,4 @@ API Name: **Email_Approved_Abstract** (IMPORTANT: it MUST be spelled exactly lik
 7. Assign the Marketing App Extension to all relevant Business Units:
 <img width="650" alt="Email Validator - Business Unit Assignment" src="https://user-images.githubusercontent.com/117530343/208314297-84784a42-dbe9-41db-aff9-704f7715922d.png">
 
+8. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
