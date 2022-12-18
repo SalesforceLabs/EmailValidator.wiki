@@ -34,7 +34,7 @@ _TODO: In the future release the threshold will be configurable._
 <br><br><br>
 
 5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
-* Find the Abstract service and activate it by editing the corresponding Action Type:
+* Find the **Abstract** service and activate it by editing the corresponding Action Type:
 <img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/117530343/208313666-43d97374-3ded-4a25-a7ad-bd87b182e957.png">
 
 <img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/117530343/208313772-d828858d-a96f-46d3-ad04-9dac2946acd3.png">
