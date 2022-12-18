@@ -2,7 +2,7 @@
 
 ## Prerequisites
 To use this package you would need to have access to a Salesforce org with at least 1 Pardot Business Unit already configured.
-Email Validator for Pardot is a **Marketing App Extension** and makes use of the new External Action (Action Type) and External Activity (Activity Type) features of Pardot:
+Email Validator for Pardot is a **Marketing App Extension** which uses the new External Action (Action Type) and External Activity (Activity Type) features of Pardot:
 <img width="500" alt="Pardot - Marketing App Extensions" src="https://user-images.githubusercontent.com/117530343/208311120-933c829a-a945-41f3-b7cd-1de3afbefd00.png">
 
 Learn more about Marketing App Extensions here: 
@@ -27,25 +27,10 @@ Find and assign the Permission Set “**Email Validator Admin**” to “**B2BMA
 <img width="852" alt="Email Validator Admin Permission Set - Assign to user" src="https://user-images.githubusercontent.com/117530343/208311701-48e188f0-e408-4584-b137-79f18ceed396.png">
 
 
-## Configure your chosen service
-
-### Abstract
-* Intro (+links to website)
-* Service description (taken from website)
-* Obtain your API key (link)
-* Updated date (when did you take the info from the external service)
-  * Email Validation Rule
-  * Configuration
-  * Set API key in CMT
-  * External Action
-    * Activate packaged version
-    * Create a new one using invocable action
-  * Configure External Activity
-  * Business Unit Assignment
-
-### EmailRep
-
-### Sendgrid
-
-### ZeroBounce
+## Select an Email Validation API
+To use Email Validator, you need to have at least an API key provided by one of the following supported services:
+* Abstract
+* EmailRep
+* Sendgrid
+* ZeroBounce 
 
