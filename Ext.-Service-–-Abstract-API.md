@@ -23,11 +23,32 @@ If the Prospect's quality score is below 50% (0.5), we consider it as **potentia
 _TODO: In the future release the threshold will be configurable._
 
 ## Email Validator Configuration
-  * Email Validation Rule
-  * Configuration
-  * Set API key in CMT
-  * External Action
-    * Activate packaged version
-    * Create a new one using invocable action
-  * Configure External Activity
-  * Business Unit Assignment
+1. Sign up on Abstract & obtain your API key from <https://app.abstractapi.com/users/signup?target=/api/email-validation/pricing/select>
+2. From **Salesforce Setup**, search **Custom Metadata Types** and locate "**Email Validator Setting**"
+3. Click on "**Manage Records**"
+<img width="650" alt="Email Validator - Custom Metadata Types" src="https://user-images.githubusercontent.com/117530343/208312882-82fd5001-ac28-4d16-983b-78780203dd56.png">
+<br><br><br>
+
+4. Edit the record named "**Abstract_API_Key**" and copy-paste your API key into the **Value** field
+<img width="650" alt="APIKEY_Abstract" src="https://user-images.githubusercontent.com/117530343/208313078-09af58d5-960e-4e49-8418-ad01ead4ccee.png">
+<br><br><br>
+
+5. From **Salesforce Setup**, search **Marketing Extension Apps** and click on **Email Validator** app:
+* Find the Abstract service and activate it by editing the corresponding Action Type:
+<img width="650" alt="Email Validator - Marketing Extension App" src="https://user-images.githubusercontent.com/117530343/208313666-43d97374-3ded-4a25-a7ad-bd87b182e957.png">
+
+<img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/117530343/208313772-d828858d-a96f-46d3-ad04-9dac2946acd3.png">
+
+6. From **Activity Type** related list, click on **New** and create a record with the following values:
+
+Activity Name: **Email Approved (Abstract)** (this is just a label and you can name it as you want)
+
+API Name: **Email_Approved_Abstract** (IMPORTANT: it MUST be spelled exactly like this)
+
+
+<img width="650" alt="Activity Type - Abstract" src="https://user-images.githubusercontent.com/117530343/208314136-13118f5a-3fe6-415c-9c97-5d000464e025.png">
+
+
+7. Assign the Marketing Extension App to all relevant Business Units:
+<img width="650" alt="Email Validator - Business Unit Assignment" src="https://user-images.githubusercontent.com/117530343/208314297-84784a42-dbe9-41db-aff9-704f7715922d.png">
+
