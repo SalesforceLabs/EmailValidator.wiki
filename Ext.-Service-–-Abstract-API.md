@@ -39,6 +39,7 @@ _TODO: In the future release the threshold will be configurable._
 
 <img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/117530343/208313772-d828858d-a96f-46d3-ad04-9dac2946acd3.png">
 <br><br><br><br>
+
 6. From **Activity Type** related list, click on **New** and create a record with the following values:
 
 Activity Name: **Email Approved (Abstract)** (this is just a label and you can name it as you want)
