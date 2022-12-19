@@ -16,6 +16,9 @@ Improve your delivery rate and clean your email lists with Abstract's industry-l
 **Obtain your API key here:**
 https://app.abstractapi.com/users/signup?target=/api/email-validation/pricing/select
 
+**Free tier:**
+100 requests / month
+
 ## Email Validation Rule
 We send the email address of the Pardot Prospect and we receive a numeric "**Quality Score**" [between 0 and 1]<br/>
 If the Prospect's quality score is below 50% (0.5), we consider it as **potential spam**.
