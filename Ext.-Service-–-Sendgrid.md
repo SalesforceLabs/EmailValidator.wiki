@@ -5,6 +5,8 @@
 
 https://sendgrid.com/solutions/email-api/email-address-validation-api/
 
+https://docs.sendgrid.com/ui/managing-contacts/email-address-validation
+
 **Service Description:**
 
 Use our real-time API to detect and suppress invalid email addresses. With a clean list, you reduce your bounce rate and perform better with mailbox providers to improve delivery.
