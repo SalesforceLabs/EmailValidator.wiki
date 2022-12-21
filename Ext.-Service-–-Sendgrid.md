@@ -20,7 +20,7 @@ Email Address Validation is available to Email API Pro and Premier level account
 N/A
 
 ## Email Validation Rule
-If Sendgrid's verdict attribute is different from "Valid" (i.e. ), we consider it as **potential spam**.
+If Sendgrid's verdict attribute is different from "_Valid_" (i.e. _Risky_ or _Invalid_), we consider it as **potential spam**.
 
 <img width="650" alt="SendgridVerdict" src="https://user-images.githubusercontent.com/117530343/208899528-def5f74d-b6b4-442c-9e81-ca3fcd2e2618.png">
 
