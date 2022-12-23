@@ -40,14 +40,17 @@ If ZeroBounce **status** attribute is different from "_valid_" (i.e. it's one of
 <br><br><br>
 
 4. Edit the record named "**Zerobounce_API_Key**" and copy-paste your API key into the **Value** field
-
-<br>TODO: Update image<br>
-<img width="650" alt="APIKEY_Abstract" src="https://user-images.githubusercontent.com/117530343/208313078-09af58d5-960e-4e49-8418-ad01ead4ccee.png">
+<img width="650" alt="APIKEY_Zerobounce" src="https://user-images.githubusercontent.com/104425540/209355343-a3e30992-45ec-4ecf-b306-724f46091cf7.png">
 <br><br><br>
 
 5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
 * Find the **ZeroBounce** service and activate it by editing the corresponding Action Type:
 <img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/117530343/208313666-43d97374-3ded-4a25-a7ad-bd87b182e957.png">
+
+
+![doc_emailvalidator_zerobounce](https://user-images.githubusercontent.com/104425540/209355786-65dc9329-c442-405a-a3ad-53615be9ef9f.jpeg)
+
+
 
 <img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/117530343/208313772-d828858d-a96f-46d3-ad04-9dac2946acd3.png">
 <br><br><br><br>
