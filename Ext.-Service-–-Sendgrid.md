@@ -36,15 +36,14 @@ If Sendgrid's verdict attribute is different from "_Valid_" (i.e. _Risky_ or _In
 <br><br><br>
 
 4. Edit the record named "**Sendgrid_API_Key**" and copy-paste your API key into the **Value** field
-TODO: Update image
-<img width="650" alt="APIKEY_Abstract" src="https://user-images.githubusercontent.com/117530343/208313078-09af58d5-960e-4e49-8418-ad01ead4ccee.png">
+<img width="650" alt="APIKEY_Sendgrid" src="https://user-images.githubusercontent.com/104425540/209356337-3a69c04f-d9dc-4f41-98b1-045bddacb209.png">
 <br><br><br>
 
 5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
 * Find the **Sendgrid** service and activate it by editing the corresponding Action Type:
-<img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/117530343/208313666-43d97374-3ded-4a25-a7ad-bd87b182e957.png">
+<img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/104425540/209356421-c835de7a-a3a8-4e9a-a75f-e8601cc5ee46.jpeg">
 
-<img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/117530343/208313772-d828858d-a96f-46d3-ad04-9dac2946acd3.png">
+<img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/104425540/209356457-a0a54dcf-290e-4cf1-86b5-e5eb960f0900.jpeg">
 <br><br><br><br>
 
 6. From **Activity Type** related list, click on **New** and create a record with the following values:
@@ -52,9 +51,7 @@ TODO: Update image
 Activity Name: **Email Approved (Sendgrid)** (this is just a label and you can name it as you want)
 
 API Name: **Email_Approved_Sendgrid** (IMPORTANT: it MUST be spelled exactly like this)
-
-<br>TODO: Update image<br>
-<img width="650" alt="Activity Type - Abstract" src="https://user-images.githubusercontent.com/117530343/208314136-13118f5a-3fe6-415c-9c97-5d000464e025.png">
+<img width="650" alt="Activity Type - Sendgrid" src="https://user-images.githubusercontent.com/104425540/209356494-d1825c5a-550e-4f54-b4e6-e67441ff1640.png">
 <br><br><br><br>
 
 7. Assign the Marketing App Extension to all relevant Business Units:
