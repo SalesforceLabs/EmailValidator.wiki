@@ -45,14 +45,9 @@ If ZeroBounce **status** attribute is different from "_valid_" (i.e. it's one of
 
 5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
 * Find the **ZeroBounce** service and activate it by editing the corresponding Action Type:
-<img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/117530343/208313666-43d97374-3ded-4a25-a7ad-bd87b182e957.png">
+<img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/104425540/209355786-65dc9329-c442-405a-a3ad-53615be9ef9f.jpeg">
 
-
-![doc_emailvalidator_zerobounce](https://user-images.githubusercontent.com/104425540/209355786-65dc9329-c442-405a-a3ad-53615be9ef9f.jpeg)
-
-
-
-<img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/117530343/208313772-d828858d-a96f-46d3-ad04-9dac2946acd3.png">
+<img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/104425540/209355951-29b4f622-175a-4b4d-be01-61458f30fb59.jpeg">
 <br><br><br><br>
 
 6. From **Activity Type** related list, click on **New** and create a record with the following values:
@@ -60,9 +55,7 @@ If ZeroBounce **status** attribute is different from "_valid_" (i.e. it's one of
 Activity Name: **Email Approved (Zerobounce)** (this is just a label and you can name it as you want)
 
 API Name: **Email_Approved_Zerobounce** (IMPORTANT: it MUST be spelled exactly like this)
-
-<br>TODO: Update image<br>
-<img width="650" alt="Activity Type - Abstract" src="https://user-images.githubusercontent.com/117530343/208314136-13118f5a-3fe6-415c-9c97-5d000464e025.png">
+<img width="650" alt="Activity Type - Zerobounce" src="https://user-images.githubusercontent.com/104425540/209356010-3bfaf9c1-d855-4f55-a289-cfa1531059dc.png">
 <br><br><br><br>
 
 7. Assign the Marketing App Extension to all relevant Business Units:
