@@ -23,10 +23,7 @@ https://app.abstractapi.com/users/signup?target=/api/email-validation/pricing/se
 We send the email address of the Pardot Prospect and we receive a numeric "**Quality Score**" [between 0 and 1]<br/>
 If the Prospect's quality score is below 50% (0.5), we consider it as **potential spam**.
 
-PRO TIP: You can adjust the default threshold of 0.5 from the **Email Validator Setup** tab, using the slider in the Abstract card:
-
-![Screenshot 2023-01-09 at 19 37 22](https://user-images.githubusercontent.com/117530343/211382681-0ae31203-f98a-4c25-8a70-b4ca58351cbd.png)
-
+PRO TIP: You can adjust the default threshold of 0.5 from the **Email Validator Setup** tab, using the slider in the Abstract card (see below)
 
 ## Email Validator Configuration
 1. Sign up on Abstract & obtain your API key from <https://app.abstractapi.com/users/signup?target=/api/email-validation/pricing/select>
