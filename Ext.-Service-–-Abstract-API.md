@@ -32,6 +32,7 @@ PRO TIP: You can adjust the default threshold of 0.5 from the **Email Validator 
 1. Sign up on Abstract & obtain your API key from <https://app.abstractapi.com/users/signup?target=/api/email-validation/pricing/select>
 2. Open the **Email Validator Setup** tab, scroll down to **External Email Validation APIs** section and find the configuration card for **Abstract**
 3. Enter your API key and set a Quality Score Threshold (above which the email is considered good, you can start with 50% and adjust based on your results), then click "Save"
+
 ![image](https://user-images.githubusercontent.com/117530343/211384875-8a208aa3-c890-4a36-bdde-34a3ed444970.png)
 
 <br><br><br>
