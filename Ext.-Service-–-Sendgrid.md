@@ -29,24 +29,25 @@ If Sendgrid's verdict attribute is different from "_Valid_" (i.e. _Risky_ or _In
 
 
 ## Email Validator Configuration
-1. Sign up on Sendgrid & obtain your API key from <https://signup.sendgrid.com/>
-2. From **Salesforce Setup**, search **Custom Metadata Types** and locate "**Email Validator Setting**"
-3. Click on "**Manage Records**"
-<img width="650" alt="Email Validator - Custom Metadata Types" src="https://user-images.githubusercontent.com/117530343/208312882-82fd5001-ac28-4d16-983b-78780203dd56.png">
+
+1. Sign up on Sendgrid & obtain your API key from <https://signup.sendgrid.com>
+2. Open the **Email Validator Setup** tab, scroll down to **External Email Validation APIs** section and find the configuration card for **Sendgrid**
+<img width="320" alt="Screenshot 2023-01-10 at 18 00 59" src="https://user-images.githubusercontent.com/104425540/211618108-18a09662-7459-43ed-be5c-5b224530c6e4.png">
+<br><br>
+3. Enter your API key then click "Save"
+<br><br>
+<img width="320" alt="Screenshot 2023-01-10 at 18 01 07" src="https://user-images.githubusercontent.com/104425540/211618136-0bd06ad1-e2ef-4daa-b744-0aca6439ce45.png">
 <br><br><br>
 
-4. Edit the record named "**Sendgrid_API_Key**" and copy-paste your API key into the **Value** field
-<img width="650" alt="APIKEY_Sendgrid" src="https://user-images.githubusercontent.com/104425540/209356337-3a69c04f-d9dc-4f41-98b1-045bddacb209.png">
-<br><br><br>
 
-5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
+4. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
 * Find the **Sendgrid** service and activate it by editing the corresponding Action Type:
 <img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/104425540/209356421-c835de7a-a3a8-4e9a-a75f-e8601cc5ee46.jpeg">
 
 <img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/104425540/209356457-a0a54dcf-290e-4cf1-86b5-e5eb960f0900.jpeg">
 <br><br><br><br>
 
-6. From **Activity Type** related list, click on **New** and create a record with the following values:
+5. From **Activity Type** related list, click on **New** and create a record with the following values:
 
 Activity Name: **Email Approved (Sendgrid)** (this is just a label and you can name it as you want)
 
@@ -54,8 +55,8 @@ API Name: **Email_Approved_Sendgrid** (IMPORTANT: it MUST be spelled exactly lik
 <img width="650" alt="Activity Type - Sendgrid" src="https://user-images.githubusercontent.com/104425540/209356494-d1825c5a-550e-4f54-b4e6-e67441ff1640.png">
 <br><br><br><br>
 
-7. Assign the Marketing App Extension to all relevant Business Units:
+6. Assign the Marketing App Extension to all relevant Business Units:
 <img width="650" alt="Email Validator - Business Unit Assignment" src="https://user-images.githubusercontent.com/117530343/208314297-84784a42-dbe9-41db-aff9-704f7715922d.png">
 <br><br><br><br>
 
-8. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
+7. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
