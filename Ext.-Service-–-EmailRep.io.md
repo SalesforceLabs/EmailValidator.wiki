@@ -25,17 +25,17 @@ If EmailRep flags an email address as "suspicious" we consider it as **potential
 
 
 ## Email Validator Configuration
+
 1. Sign up on EmailRep & obtain your API key from <https://emailrep.io/key>
-2. From **Salesforce Setup**, search **Custom Metadata Types** and locate "**Email Validator Setting**"
-3. Click on "**Manage Records**"
-<img width="650" alt="Email Validator - Custom Metadata Types" src="https://user-images.githubusercontent.com/117530343/208312882-82fd5001-ac28-4d16-983b-78780203dd56.png">
+2. Open the **Email Validator Setup** tab, scroll down to **External Email Validation APIs** section and find the configuration card for **EmailRep**
+<img width="320" alt="Screenshot 2023-01-10 at 18 00 28" src="https://user-images.githubusercontent.com/104425540/211616126-c6b815d2-3881-47cb-a1a6-c23f1551afe4.png">
+<br><br>
+3. Enter your API key then click "Save"
+<br><br>
+<img width="320" alt="Screenshot 2023-01-10 at 18 00 43" src="https://user-images.githubusercontent.com/104425540/211616168-da6bd76d-801c-4896-8120-6341c63c9d40.png">
 <br><br><br>
 
-4. Edit the record named "**EmailRep_API_Key**" and copy-paste your API key into the **Value** field
-<img width="650" alt="APIKEY_Abstract" src="https://user-images.githubusercontent.com/104425540/209360180-519a7dcc-ebe2-4184-9526-cf892eca6643.png">
-<br><br><br>
-
-5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
+4. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
 * Find the **EmailRep** service and activate it by editing the corresponding Action Type:
 
 <img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/104425540/209360248-9783a462-6f2b-453d-a471-528ba74c208d.jpeg">
@@ -43,7 +43,7 @@ If EmailRep flags an email address as "suspicious" we consider it as **potential
 <img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/104425540/209360281-6d067a7c-0b85-474b-bdd4-c604a21ef85f.jpeg">
 <br><br><br><br>
 
-6. From **Activity Type** related list, click on **New** and create a record with the following values:
+5. From **Activity Type** related list, click on **New** and create a record with the following values:
 
 Activity Name: **Email Approved (EmailRep.io)** (this is just a label and you can name it as you want)
 
@@ -52,8 +52,8 @@ API Name: **Email_Approved_EmailRep_io** (IMPORTANT: it MUST be spelled exactly 
 <img width="650" alt="Activity Type - EmailRep" src="https://user-images.githubusercontent.com/104425540/209360392-aae6c523-d52a-4110-88ee-e3c1a723e90a.png">
 <br><br><br><br>
 
-7. Assign the Marketing App Extension to all relevant Business Units:
+6. Assign the Marketing App Extension to all relevant Business Units:
 <img width="650" alt="Email Validator - Business Unit Assignment" src="https://user-images.githubusercontent.com/117530343/208314297-84784a42-dbe9-41db-aff9-704f7715922d.png">
 <br><br><br><br>
 
-8. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
+7. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
