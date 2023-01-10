@@ -33,24 +33,24 @@ If ZeroBounce **status** attribute is different from "_valid_" (i.e. it's one of
 
 
 ## Email Validator Configuration
-1. Sign up on ZeroBounce & obtain your API key from <https://www.zerobounce.net/members/register/>
-2. From **Salesforce Setup**, search **Custom Metadata Types** and locate "**Email Validator Setting**"
-3. Click on "**Manage Records**"
-<img width="650" alt="Email Validator - Custom Metadata Types" src="https://user-images.githubusercontent.com/117530343/208312882-82fd5001-ac28-4d16-983b-78780203dd56.png">
+
+1. Sign up on ZeroBounce & obtain your API key from <https://emailrep.io/key>
+2. Open the **Email Validator Setup** tab, scroll down to **External Email Validation APIs** section and find the configuration card for **ZeroBounce**
+<img width="320" alt="Screenshot 2023-01-10 at 18 01 23" src="https://user-images.githubusercontent.com/104425540/211619709-6665f58d-f7f6-48db-b233-4b1e7569a77a.png">
+<br><br>
+3. Enter your API key then click "Save"
+<br><br>
+<img width="320" alt="Screenshot 2023-01-10 at 18 01 36" src="https://user-images.githubusercontent.com/104425540/211619718-1a9433d0-f1ec-4824-b1c0-c57da0eaab88.png">
 <br><br><br>
 
-4. Edit the record named "**Zerobounce_API_Key**" and copy-paste your API key into the **Value** field
-<img width="650" alt="APIKEY_Zerobounce" src="https://user-images.githubusercontent.com/104425540/209355343-a3e30992-45ec-4ecf-b306-724f46091cf7.png">
-<br><br><br>
-
-5. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
+4. From **Salesforce Setup**, search **Marketing App Extension** and click on **Email Validator** app:
 * Find the **ZeroBounce** service and activate it by editing the corresponding Action Type:
 <img width="650" alt="Email Validator - Marketing App Extension" src="https://user-images.githubusercontent.com/104425540/209355786-65dc9329-c442-405a-a3ad-53615be9ef9f.jpeg">
 
 <img width="400" alt="External Action Activation" src="https://user-images.githubusercontent.com/104425540/209355951-29b4f622-175a-4b4d-be01-61458f30fb59.jpeg">
 <br><br><br><br>
 
-6. From **Activity Type** related list, click on **New** and create a record with the following values:
+5. From **Activity Type** related list, click on **New** and create a record with the following values:
 
 Activity Name: **Email Approved (Zerobounce)** (this is just a label and you can name it as you want)
 
@@ -58,8 +58,8 @@ API Name: **Email_Approved_Zerobounce** (IMPORTANT: it MUST be spelled exactly l
 <img width="650" alt="Activity Type - Zerobounce" src="https://user-images.githubusercontent.com/104425540/209356010-3bfaf9c1-d855-4f55-a289-cfa1531059dc.png">
 <br><br><br><br>
 
-7. Assign the Marketing App Extension to all relevant Business Units:
+6. Assign the Marketing App Extension to all relevant Business Units:
 <img width="650" alt="Email Validator - Business Unit Assignment" src="https://user-images.githubusercontent.com/117530343/208314297-84784a42-dbe9-41db-aff9-704f7715922d.png">
 <br><br><br><br>
 
-8. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
+7. If not yet done, create a [Connected App for Pardot](https://github.com/SalesforceLabs/EmailValidator/wiki/1.-Setup-Guide#4-pardot-connected-app)
