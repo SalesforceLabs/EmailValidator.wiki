@@ -34,7 +34,7 @@ If ZeroBounce **status** attribute is different from "_valid_" (i.e. it's one of
 
 ## Email Validator Configuration
 
-1. Sign up on ZeroBounce & obtain your API key from <https://emailrep.io/key>
+1. Sign up on ZeroBounce & obtain your API key from <https://www.zerobounce.net/members/register/>
 2. Open the **Email Validator Setup** tab, scroll down to **External Email Validation APIs** section and find the configuration card for **ZeroBounce**
 <img width="320" alt="Screenshot 2023-01-10 at 18 01 23" src="https://user-images.githubusercontent.com/104425540/211619709-6665f58d-f7f6-48db-b233-4b1e7569a77a.png">
 <br><br>
